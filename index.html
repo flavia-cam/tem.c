@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Calendário de Gastos - Soluço & Astrid</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet">
+</head>
+<body>
+  <h1>📅 Diário de Rolês - Estilo Viking</h1>
+
+  <div id="seletor-data">
+    <select id="mes"></select>
+    <select id="ano"></select>
+    <button onclick="atualizarCalendario()">Atualizar</button>
+  </div>
+
+  <div id="calendar"></div>
+
+  <div id="gasto-form" class="hidden">
+    <h2>Adicionar Gasto - <span id="selected-date"></span></h2>
+    <label>Tipo:
+      <select id="tipo">
+        <option value="pix">PIX</option>
+        <option value="credito">Cartão de Crédito</option>
+        <option value="debito">Cartão de Débito</option>
+        <option value="dinheiro">Dinheiro</option>
+      </select>
+    </label>
+    <label>Valor: <input type="number" id="valor" /></label>
+    <label>Descrição: <input type="text" id="descricao" /></label>
+    <label>Foto do rolê: <input type="file" id="foto" accept="image/*" /></label>
+    <div id="foto-preview"></div>
+    <button onclick="salvarGasto()">Salvar</button>
+    <button onclick="excluirGasto()">Excluir</button>
+  </div>
+
+  <button onclick="location.href='grafico.html'">Ver Gráficos</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
